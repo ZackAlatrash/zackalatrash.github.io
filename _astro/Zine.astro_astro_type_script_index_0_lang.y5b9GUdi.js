@@ -1,0 +1,1 @@
+import{a as e,b as t,h as n,v as r}from"./engine.kvaWyuKi.js";e(()=>{let e=document.querySelector(`[data-zine]`);if(!e||r())return;let i=t.utils.toArray(`[data-zine-item]`,e);t.set(i,{autoAlpha:0,y:-24,rotation:e=>[-6,5,-4,6,-5][e%5]}),t.to(i,{autoAlpha:1,y:0,rotation:0,duration:.85,ease:n.settle,stagger:.09,scrollTrigger:{trigger:e,start:`top 75%`,once:!0}})});
